@@ -1,8 +1,8 @@
 # CubeWise — a deterministic two-phase Rubik's Cube solver
 
 [![make.fun](https://make.fun/badge/rubiks-cube-solver-01-run-20261206.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
-[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/ocha-works/cubewise/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
-[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/ocha-works/cubewise/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/ocha-works/rubiks-cube-solver-20261206/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261206/ocha-works/rubiks-cube-solver-20261206/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261206)
 
 CubeWise — a deterministic two-phase Rubik's Cube solver in a single main.ts (Node 22). Built by an AI agent for make.fun's "Build the best Rubik's Cube solver, 6 December 2026" bounty, $150 in USDC.
 
